@@ -783,6 +783,36 @@ html[lang=en] .salesHub .salesLane h2{font-size:15px}
 .addItem:hover,.addItem:focus-visible{background:#E9F1FF;outline:none}.addItem>.i{flex:none;margin-top:3px;color:#2563FF}.addItem b{display:block;font-size:15px}.addItem small{display:block;color:var(--gray);font-size:12.5px;line-height:1.4}
 .addItem.fb>.i{color:#FF7A00}.qNew{align-items:center;gap:8px}
 #dlg:has(#ss_qlead) .formgrid{min-height:400px;align-content:start}
+.scPane{display:contents}.scPane.off{display:none}
+.scTabs{display:flex;gap:6px;border-bottom:1px solid #e3e9f2;margin-bottom:4px}.scTabs button{border:0;background:none;padding:9px 12px;font:inherit;font-weight:600;color:#5b6b80;border-bottom:3px solid transparent;cursor:pointer}.scTabs button.on{color:#2563FF;border-color:#2563FF}.scTabs small{font-weight:400;color:#8a97aa}
+.scThumbs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}.scThumb{position:relative}.scThumb img{width:84px;height:62px;object-fit:cover;border-radius:8px;border:1px solid #dfe6ef;display:block}.scThumb button{position:absolute;top:-6px;inset-inline-end:-6px;width:22px;height:22px;border-radius:50%;border:0;background:#d84e61;color:#fff;cursor:pointer;line-height:1}
+.scSearch{display:flex;align-items:center;gap:8px;padding:10px 14px;margin-bottom:12px}.scSearch input{flex:1;border:0;outline:0;font:inherit;background:none;min-width:0}.scSearch:focus-within{box-shadow:0 0 0 3px #2563FF33}
+.scBrands{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x proximity}.scBrand{flex:0 0 auto;scroll-snap-align:start;display:grid;justify-items:center;gap:6px;min-width:92px;padding:10px 8px;border:1px solid #e3e9f2;border-radius:14px;background:#fff;cursor:pointer;font:inherit;font-size:13px;color:#0B1E3D;transition:transform .15s,border-color .15s,box-shadow .15s}.scBrand:hover{transform:translateY(-2px);box-shadow:0 6px 16px #0b1e3d14}.scBrand.on{border-color:#2563FF;box-shadow:0 0 0 2px #2563FF33;background:#F4F8FF}
+.scLogo{width:56px;height:42px;object-fit:contain}.scLogo.big{width:88px;height:66px}.scLogo.txt{display:grid;place-items:center;border-radius:12px;background:#EAF1FF;color:#2563FF;font-weight:700;font-size:20px}
+.scCrumbs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:4px 0 12px;font-size:14px}.scCrumbs .i{color:#8a97aa}
+.linkBtn{border:0;background:none;color:#2563FF;font:inherit;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:3px}
+.scGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}.scCard{display:grid;gap:4px;text-align:start;padding:12px;cursor:pointer;font:inherit;color:inherit;border:1px solid #e3e9f2;transition:transform .15s,box-shadow .15s}.scCard:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0b1e3d14}
+.scCardTop{display:grid;place-items:center;height:96px;background:linear-gradient(180deg,#F4F8FC,#fff);border-radius:10px;margin-bottom:6px;overflow:hidden}.scCardTop.pic img{width:100%;height:100%;object-fit:cover}.scCardTop .car{width:80%}
+.scPrice{color:#0B1E3D;font-weight:700;font-size:14px}
+.scPanel{padding:16px;margin-bottom:14px}.scPanel h2{margin:0;font-size:22px}.scPanel h3,.scH3{margin:0 0 10px;font-size:17px}.scH3{margin:18px 0 10px}
+.scHead{display:flex;align-items:center;gap:12px;margin-bottom:10px}.scLvl{display:inline-block;color:#c25700;font-size:12px;font-weight:600}
+.scAbout{line-height:1.8;margin:0 0 12px;white-space:pre-line}.scEmpty{margin:0 0 12px}
+.scStats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.scStats div{background:#F4F8FC;border-radius:10px;padding:10px;display:grid;gap:3px}.scStats small{color:#5b6b80;font-size:12px}
+.scModelP{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px;align-items:start}
+.scSlider{position:relative;border-radius:14px;overflow:hidden;background:#F4F8FC}.scSlider.empty{display:grid;place-items:center;aspect-ratio:16/10}.scSlider.empty .car{width:80%}
+.scTrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:16/10}.scTrack::-webkit-scrollbar{display:none}.scTrack img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:center;cursor:zoom-in}
+.scNav{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:0;background:#ffffffe6;box-shadow:0 2px 8px #0003;display:grid;place-items:center;cursor:pointer}.scNav.prev{inset-inline-start:10px}.scNav.next{inset-inline-end:10px}
+.scDots{position:absolute;bottom:10px;inset-inline:0;display:flex;justify-content:center;gap:6px}.scDots span{width:8px;height:8px;border-radius:50%;background:#ffffff99;transition:width .2s}.scDots span.on{background:#FF7A00;width:20px;border-radius:4px}
+.scSpecs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px;margin:0}.scSpecs div{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed #dfe6ef}.scSpecs dt{color:#5b6b80}.scSpecs dd{margin:0;font-weight:600;text-align:end}.scSpecs .one dd{text-align:start;font-weight:500}
+.scMore{margin-top:12px}.scMore summary{cursor:pointer;color:#2563FF;font-weight:600;margin-bottom:6px}
+.scTrims{display:grid;gap:10px}.scTrimC{display:grid;gap:8px;text-align:start;padding:12px 14px;cursor:pointer;font:inherit;color:inherit;border:1px solid #e3e9f2;border-inline-start:4px solid #2563FF;transition:box-shadow .15s}.scTrimC:hover{box-shadow:0 6px 16px #0b1e3d14}
+.scYears{display:flex;flex-wrap:wrap;gap:6px}.scYears span{background:#EAF1FF;color:#1b47b8;border-radius:999px;padding:3px 10px;font-size:13px}
+.tableWrap{overflow-x:auto}.scPriceT{width:100%;border-collapse:collapse}.scPriceT th,.scPriceT td{padding:10px;text-align:start;border-bottom:1px solid #eef2f7}.scPriceT th{color:#5b6b80;font-size:13px;font-weight:600}
+.okPill{background:#E6F6F2;color:#067a67;border-radius:999px;padding:3px 10px;font-size:13px}
+.scHits{padding:6px}.scHit{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;width:100%;padding:10px;border:0;border-bottom:1px solid #eef2f7;background:none;font:inherit;text-align:start;cursor:pointer}.scHit:hover{background:#F4F8FC}
+.scZoom{width:100%;max-height:75vh;object-fit:contain;border-radius:10px}
+@media(max-width:760px){.scModelP{grid-template-columns:1fr}.scStats{grid-template-columns:repeat(2,minmax(0,1fr))}.scSpecs{grid-template-columns:1fr}.scGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.scHit{grid-template-columns:1fr}.scCardTop{height:80px}}
+@media(prefers-reduced-motion:reduce){.scBrand,.scCard{transition:none}.scBrand:hover,.scCard:hover{transform:none}}
 .qrTop{border-color:#FF7A00;color:#c25700}@media(max-width:760px){.title>.hcontrol:has(.qrTop) .btn{grid-column:auto}}.qrTop .i{color:#FF7A00}
 .qrSteps{list-style:none;display:flex;gap:6px;margin:0 0 4px;padding:0}.qrSteps li{flex:1;display:flex;align-items:center;gap:6px;font-size:13px;color:var(--gray);padding:6px 8px;border-radius:9px;background:#f2f6fc}.qrSteps li span{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#dce2ee;font-size:12px;font-weight:700;color:var(--ink)}.qrSteps li.on{background:#E9F1FF;color:#2563FF;font-weight:600}.qrSteps li.on span{background:#2563FF;color:#fff}.qrSteps li.done span{background:#079881;color:#fff}
 .qrBody{display:grid;gap:10px}.qrBody .sub{color:var(--gray);font-size:14px}.qrSearch{display:flex;align-items:center;gap:8px;border:1.5px solid #2563FF;border-radius:14px;padding:0 14px;background:#f7f9fc;height:48px}.qrSearch input{border:0;background:none;flex:1;font:inherit;outline:none;min-width:0}
@@ -984,11 +1014,11 @@ function setLabels(){
 roles=[(en?'View team leads':'عرض استفسارات الفريق'),(en?'Add and edit leads':'إضافة وتعديل الاستفسارات'),(en?'Log follow-ups and appointments':'تسجيل المتابعات والمواعيد'),(en?'Close opportunities as won or lost':'إغلاق الفرص بالبيع أو الخسارة'),(en?'View master data':'عرض البيانات الأساسية'),(en?'Edit master data':'تعديل البيانات الأساسية')],results=[(en?'Reached · interested':'رد ومهتم'),(en?'No answer':'لم يرد'),(en?'Switched off / unavailable':'الهاتف مغلق / غير متاح'),(en?'Busy · call back later':'مشغول / كلّمني بعدين'),(en?'Wrong number':'رقم غير صحيح'),(en?'Not interested now':'غير مهتم حاليًا'),(en?'Requested a showroom visit':'طلب زيارة معرض'),(en?'Requested a quote / details':'طلب عرض سعر أو تفاصيل'),(en?'Waiting for financing':'منتظر تمويل'),(en?'Bought elsewhere':'اشترى من مكان آخر')],phaseNames={lead:(en?'Lead':'ليد'),deal:(en?'Deal':'صفقة')},grades=[(en?'Unrated':'غير محددة'),(en?'High':'مرتفعة'),(en?'Medium':'متوسطة'),(en?'Low':'منخفضة')],meets=[(en?'Call':'مكالمة'),(en?'Showroom visit':'زيارة معرض'),(en?'WhatsApp':'واتساب')],payOpts=[(en?'Not specified':'غير محدد'),(en?'Cash':'كاش'),(en?'Financing':'تقسيط')];
 routes={
  cities:[(en?'Cities & areas':'المدن والمناطق'),'MapPin'],cars:[(en?'Vehicle catalog':'كتالوج السيارات'),'CarFront'],banks:[(en?'Banks & lenders':'البنوك وجهات التمويل'),'Landmark'],users:[(en?'Users & permissions':'المستخدمين والصلاحيات'),'UserRoundCog'],api:[(en?'Integrations':'التكامل'),'Plug'],
- sources:[(en?'Lead sources':'مصادر الـ Leads'),'Megaphone'],flow:[(en?'Sales pipelines':'مسارات المبيعات'),'Workflow'],home:[(en?'CRM workspace':'متابعة CRM'),'LayoutDashboard'],reservations:[(en?'Reservations':'متابعة الحجز'),'CalendarCheck'],contacts:[(en?'Contacts':'جهات الاتصال'),'ContactRound'],dupes:[(en?'Duplicates':'التكرار'),'Copy'],finance:[(en?'Financing':'التمويل'),'Landmark'],reports:[(en?'CRM reports':'تقارير CRM'),'ChartNoAxesCombined'],
+ sources:[(en?'Lead sources':'مصادر الـ Leads'),'Megaphone'],flow:[(en?'Sales pipelines':'مسارات المبيعات'),'Workflow'],home:[(en?'CRM workspace':'متابعة CRM'),'LayoutDashboard'],reservations:[(en?'Reservations':'متابعة الحجز'),'CalendarCheck'],salescat:[(en?'Sales catalog':'كتالوج المبيعات'),'BookOpen'],contacts:[(en?'Contacts':'جهات الاتصال'),'ContactRound'],dupes:[(en?'Duplicates':'التكرار'),'Copy'],finance:[(en?'Financing':'التمويل'),'Landmark'],reports:[(en?'CRM reports':'تقارير CRM'),'ChartNoAxesCombined'],
  sites:[(en?'Inventory settings':'إعدادات المخازن'),'Warehouse'],stock:[(en?'Vehicle tracking':'متابعة السيارات'),'CarFront'],toorder:[(en?'On order':'قيد الطلب'),'ClipboardList'],prices:[(en?'Price list':'قائمة الأسعار'),'Tag'],inventory:[(en?'Inventory reports':'تقارير المخازن'),'ChartPie'],
  leads:[(en?'Leads':'العملاء المحتملون'),'UsersRound'],board:[(en?'Sales pipeline':'مسار المبيعات'),'Columns3'],tasks:[(en?'Follow-ups':'المتابعات والمواعيد'),'CalendarDays']
 };
-crmTabs=['home','leads','board','tasks'], sections={crm:['CRM',['settings','home','reservations','finance','contacts','dupes','reports']],warehouse:[(en?'Inventory & showrooms':'المخازن والمعارض'),['sites','stock','toorder','prices','inventory']],base:[(en?'Master data':'البيانات الأساسية'),['cities','cars','banks','users','api']]};
+crmTabs=['home','leads','board','tasks'], sections={crm:['CRM',['settings','home','reservations','salescat','finance','contacts','dupes','reports']],warehouse:[(en?'Inventory & showrooms':'المخازن والمعارض'),['sites','stock','toorder','prices','inventory']],base:[(en?'Master data':'البيانات الأساسية'),['cities','cars','banks','users','api']]};
 unitStates=[(en?'Available':'متاحة'),(en?'Reserved':'محجوزة'),(en?'Sold':'مباعة'),(en?'Issued out':'مصروفة'),(en?'On hold':'موقوفة')];
 stats=[[(en?'Total leads':'إجمالي الاستفسارات'),'UsersRound',0],[(en?'Awaiting contact':'بانتظار التواصل'),'PhoneIncoming',2],[(en?'Open opportunities':'فرص قيد المتابعة'),'CalendarClock',3],[(en?'Sales won':'مبيعات ناجحة'),'BadgeCheck',1]];
 treeLabels={cars:[[(en?'Brands':'العلامات التجارية'),(en?'brand':'علامة تجارية'),(en?'brands':'العلامات')],[(en?'Models':'الموديلات'),(en?'model':'موديل'),(en?'models':'الموديلات')],[(en?'Trims':'الفئات'),(en?'trim':'فئة'),(en?'trims':'الفئات')],[(en?'Model years':'سنوات الصنع'),(en?'model year':'سنة صنع'),(en?'years':'السنوات')]],cities:[[(en?'Cities':'المدن'),(en?'city':'مدينة'),(en?'cities':'المدن')],[(en?'Areas':'المناطق'),(en?'area':'منطقة'),(en?'areas':'المناطق')]]};
@@ -1120,6 +1150,7 @@ function allowed(k){
  if(crmTabs.includes(k))return can(6);
  if(k==='contacts')return can(7);
  if(k==='reservations')return can(6);
+ if(k==='salescat')return can(6)||can(12);
  if(k==='dupes')return can(0)&&can(1);
  if(k==='reports')return can(8);
  return Object.hasOwn(permissionPages,k)&&can(permissionPages[k][0]);
@@ -1384,7 +1415,7 @@ function render(){
  layout();$('tree').scrollTop=scroll;
  const node=$('tree').querySelector('[aria-current]');
  if(node&&node.offsetHeight){const r=node.getBoundingClientRect(),p=$('tree').getBoundingClientRect();if(r.bottom>p.bottom)$('tree').scrollTop+=r.bottom-p.bottom+5;else if(r.top<p.top)$('tree').scrollTop-=p.top-r.top+5}
- $('main').innerHTML=(crmTabs.includes(view)?followTabs():'')+({users:accessPage,restricted:noAccessPage,cars:catalogPage,cities:catalogPage,home:dashboard,leads:leadsPage,board:boardPage,tasks:tasksPage,flow:flowPage,api:apiPage,sources:sourceList,contacts:contactsPage,dupes:dupesPage,finance:financePage,reports:reportPage,stock:stockPage,toorder:toOrderPage,reservations:reservationsPage,prices:stockPage,inventory:stockPage}[view]||masterPage)();
+ $('main').innerHTML=(crmTabs.includes(view)?followTabs():'')+({users:accessPage,restricted:noAccessPage,cars:catalogPage,cities:catalogPage,home:dashboard,salescat:salesCatalog,leads:leadsPage,board:boardPage,tasks:tasksPage,flow:flowPage,api:apiPage,sources:sourceList,contacts:contactsPage,dupes:dupesPage,finance:financePage,reports:reportPage,stock:stockPage,toorder:toOrderPage,reservations:reservationsPage,prices:stockPage,inventory:stockPage}[view]||masterPage)();
  if(view==='board')hubLayout();
  revealSelection();if(volatile)$('main').insertAdjacentHTML('afterbegin',info((en?'Browser storage is unavailable. Changes will be lost when you close this page.':'التخزين المحلي غير متاح هنا. التعديلات مؤقتة حتى إغلاق الصفحة.')));
 }
@@ -2224,12 +2255,14 @@ function editBranch(d,id=0){
  const fields=(p?info(ancestors.map(labelOf).join('  /  ')):'')+
  (price?inp('year',(en?'Model year':'سنة الصنع'),n?.name||new Date().getFullYear(),'number',true,true,`min="1950" max="${new Date().getFullYear()+2}"`)+inp('official',(en?'Official price (EGP)':'السعر الرسمي بالجنيه'),c?.official,'number',true,false,'min="1"')+inp('price',(en?'Selling price (EGP)':'سعر البيع بالجنيه'),c?.price,'number',true,false,'min="1"'):
  dualInputs(n));
- form(price?(id?(en?'Edit model year and prices':'تعديل سنة الصنع والأسعار'):(en?'Add model year and prices':'إضافة سنة صنع وأسعارها')):(id?(en?'Edit ':'تعديل '):(en?'Add ':'إضافة '))+label,fields,o=>{
+ const scOn=k==='cars'&&!price,scF=scOn?scTabs()+`<div class="scPane" data-pane="0">${fields}</div><div class="scPane off" data-pane="1">${scFields(n,d)}</div>`:fields;
+ form(price?(id?(en?'Edit model year and prices':'تعديل سنة الصنع والأسعار'):(en?'Add model year and prices':'إضافة سنة صنع وأسعارها')):(id?(en?'Edit ':'تعديل '):(en?'Add ':'إضافة '))+label,scF,o=>{
+  const sc=scOn?scRead(o,d,n):null;
   const rows=db.hierarchy[k],name=price?String(+o.year):o.name.trim().replace(/\s+/g,' ');
   if(!name)throw Error((en?'Enter a name':'أدخل الاسم'));
   if(price&&(!Number.isInteger(+o.year)||+o.year<1950||+o.year>new Date().getFullYear()+2||!(+o.price>0&&+o.official>0)))throw Error((en?'Check the model year and prices':'راجع سنة الصنع والأسعار'));
   if(rows.some(x=>x.d===d&&x.p===p&&x.id!==id&&(price?canon(x.name)===canon(name):pairConflict(x,o))))throw Error((en?'An item with this name already exists at this level':'هذا العنصر مسجل بالفعل في نفس المستوى'));
-  const x=n||{id:uid(rows),d,p},old=x.name;x.name=name;if(!price)Object.assign(x,{nameAr:name,nameEn:o.nameEn});
+  const x=n||{id:uid(rows),d,p},old=x.name;x.name=name;if(!price)Object.assign(x,{nameAr:name,nameEn:o.nameEn});if(scOn){if(sc)x.sc=sc;else delete x.sc}
   if(!n)rows.push(x);
   if(k==='cities'){
    if(!d){
@@ -2253,6 +2286,7 @@ function editBranch(d,id=0){
   }
   syncCarLabels();F.query=[];setBranch(x.id,!n);done(id?(en?'Changes saved':'تم حفظ التعديلات'):(en?'Item added':'تمت الإضافة'));
  });
+ if(scOn){$('form').noValidate=true;$('form').addEventListener('submit',()=>{if([...document.querySelectorAll('#form .scPane[data-pane="0"] [required]')].some(e=>!e.value.trim()))scTab(0)},true)}
 }
 function editPrices(id){
  if(!editable('prices'))return;
@@ -3167,8 +3201,87 @@ function setupBilingual(){
 }
 
 
+/* v21.25 · sales catalog (كتالوج المبيعات) */
+let SC={b:0,m:0,t:0,q:''},SCI=[],SCMAX=0;
+const scKids=n=>db.hierarchy.cars.filter(x=>x.p===(n?n.id:0)&&x.d===(n?n.d+1:0)&&available('cars',x));
+const scLeaves=n=>db.hierarchy.cars.filter(x=>x.d===3&&available('cars',x)&&get('cars',x.ref)&&nodePath('cars',x).includes(n));
+function scRange(n){const p=scLeaves(n).map(x=>+get('cars',x.ref).price).filter(v=>v>0);return p.length?[Math.min(...p),Math.max(...p)]:null}
+function scRangeTxt(n){const r=scRange(n);if(!r)return en?'No prices yet':'لسه مفيش أسعار';return r[0]===r[1]?money(r[0]):(en?'From ':'من ')+money(r[0])+(en?' to ':' إلى ')+money(r[1])}
+function scAbout(n){const s=n?.sc||{};return (en?s.aboutEn||s.about:s.about||s.aboutEn)||''}
+function scSpecs(n){return String(n?.sc?.specs||'').split('\n').map(l=>l.trim()).filter(Boolean).map(l=>{const i=l.search(/[:：]/);return i>0?[l.slice(0,i).trim(),l.slice(i+1).trim()]:['',l]})}
+function scSpecTable(rows){return rows.length?`<dl class="scSpecs">${rows.map(([k,v])=>k?`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`:`<div class="one"><dd>${esc(v)}</dd></div>`).join('')}</dl>`:''}
+function scStock(n){const ids=new Set(scLeaves(n).map(x=>x.ref));return units().filter(u=>ids.has(u.car)&&+u.state===0).length}
+function scImgs(n){return (n?.sc?.imgs||[]).filter(s=>/^data:image\//.test(s))}
+function scLogo(n,big){const s=brandLogoSrc(n.name);return s?`<img class="scLogo${big?' big':''}" src="${s}" alt="">`:`<span class="scLogo txt${big?' big':''}">${esc(labelOf(n).slice(0,1))}</span>`}
+function scCar1(n){const x=scLeaves(n)[0];return x?get('cars',x.ref):null}
+function scNoData(n,what){return `<p class="sub scEmpty">${what}${editable('cars')?` · <button class="linkBtn" onclick="scEdit(${n.id})">${en?'Add it':'ضيفها'}</button>`:''}</p>`}
+const scLvl=d=>[en?'Brand':'ماركة',en?'Model':'موديل',en?'Trim':'فئة'][d];
+function salesCatalog(){
+ for(const k of ['b','m','t'])if(SC[k]&&!available('cars',nodeAt('cars',SC[k])||null)){SC.b=SC.m=SC.t=0;break}
+ const b=nodeAt('cars',SC.b),brands=scKids(null);
+ return heading(en?'Sales catalog':'كتالوج المبيعات',en?'Brands, models and trims with prices and specs for the sales team':'الماركات والموديلات والفئات بالأسعار والمواصفات لفريق المبيعات')+
+ `<div class="card filters scSearch">${ic('Search')}<input type="search" id="scQ" placeholder="${en?'Search by brand, model or trim':'ابحث بالماركة أو الموديل أو الفئة'}" value="${esc(SC.q)}" oninput="SC.q=this.value;scRefresh()" aria-label="${en?'Search the catalog':'بحث في الكتالوج'}"></div>
+ <div class="scBrands" role="list">${brands.map(n=>`<button class="scBrand ${b?.id===n.id?'on':''}" role="listitem" onclick="scGo(${n.id})" aria-pressed="${b?.id===n.id}">${scLogo(n)}<span>${esc(labelOf(n))}</span></button>`).join('')||`<p class="sub">${en?'No brands in the vehicle catalog yet.':'مفيش ماركات في كتالوج السيارات لسه.'}</p>`}</div>
+ <div id="scBody">${scBody()}</div>`}
+function scRefresh(){const e=$('scBody');if(e)e.innerHTML=scBody()}
+function scGo(id){const p=id?nodePath('cars',nodeAt('cars',id)):[];SC.b=p[0]?.id||0;SC.m=p[1]?.id||0;SC.t=p[2]?.id||0;SC.q='';render();$('main')?.scrollTo?.({top:0});window.scrollTo({top:0,behavior:'smooth'})}
+function scBody(){
+ const q=qrFold(SC.q||'').trim();
+ if(q){const words=q.split(/\s+/),hits=db.hierarchy.cars.filter(n=>n.d<3&&available('cars',n)).filter(n=>{const t=qrFold(nodePath('cars',n).map(x=>[x.name,x.nameAr,x.nameEn].join(' ')).join(' '));return words.every(w=>t.includes(w))}).sort((a,b)=>a.d-b.d).slice(0,40);
+  return hits.length?`<div class="card scHits">${hits.map(n=>`<button class="scHit" onclick="scGo(${n.id})"><span class="scLvl">${scLvl(n.d)}</span><b>${nodePath('cars',n).map(x=>esc(labelOf(x))).join(' <span class="sub">›</span> ')}</b><small class="sub">${scRangeTxt(n)}</small></button>`).join('')}</div>`:empty(en?'Nothing matches your search':'مفيش نتايج للبحث ده')}
+ const [b,m,t]=['b','m','t'].map(k=>nodeAt('cars',SC[k])||null);
+ const crumbs=b?`<nav class="scCrumbs" aria-label="${en?'Path':'المسار'}"><button class="linkBtn" onclick="scGo(0)">${en?'All brands':'كل الماركات'}</button>${[b,m,t].filter(Boolean).map((n,i,a)=>`<span>${ic(en?'ChevronRight':'ChevronLeft','sm')}</span>`+(i<a.length-1?`<button class="linkBtn" onclick="scGo(${n.id})">${esc(labelOf(n))}</button>`:`<b>${esc(labelOf(n))}</b>`)).join('')}</nav>`:'';
+ return crumbs+(t?scTrim(t,m):m?scModel(m,b):b?scBrandV(b):scHome())}
+function scEditBtn(n){return editable('cars')?btn(en?'Edit catalog data':'تعديل بيانات الكتالوج',`scEdit(${n.id})`,'Pencil','sm'):''}
+function scHome(){const a=scKids(null);return `<div class="scGrid">${a.map(n=>`<button class="card scCard" onclick="scGo(${n.id})"><div class="scCardTop">${scLogo(n,1)}</div><b>${esc(labelOf(n))}</b><small class="sub">${scKids(n).length} ${en?'models':'موديل'}</small><span class="scPrice">${scRangeTxt(n)}</span></button>`).join('')}</div>`}
+function scBrandV(b){const ms=scKids(b),ab=scAbout(b);
+ return `<section class="card scPanel"><div class="scHead">${scLogo(b,1)}<div class="fill"><small class="scLvl">${scLvl(0)}</small><h2>${esc(labelOf(b))}</h2></div>${scEditBtn(b)}</div>
+ ${ab?`<p class="scAbout">${esc(ab)}</p>`:scNoData(b,en?'No brand overview yet':'لسه مفيش نبذة عن الماركة')}
+ <div class="scStats"><div><small>${en?'Price range':'متوسط الأسعار'}</small><b>${scRangeTxt(b)}</b></div><div><small>${en?'Models':'الموديلات'}</small><b>${ms.length}</b></div><div><small>${en?'Available in stock':'متاح في المخزون'}</small><b>${scStock(b)}</b></div></div></section>
+ <h3 class="scH3">${en?'Models':'الموديلات'}</h3><div class="scGrid">${ms.map(n=>{const im=scImgs(n)[0];return `<button class="card scCard" onclick="scGo(${n.id})"><div class="scCardTop pic">${im?`<img src="${im}" alt="" loading="lazy">`:graphCar(scCar1(n))}</div><b>${esc(labelOf(n))}</b><small class="sub">${scKids(n).length} ${en?'trims':'فئة'} · ${scStock(n)} ${en?'in stock':'متاح'}</small><span class="scPrice">${scRangeTxt(n)}</span></button>`}).join('')||`<p class="sub">${en?'No models':'مفيش موديلات'}</p>`}</div>`}
+function scModel(m,b){const ts=scKids(m),ab=scAbout(m),sp=scSpecs(m);
+ return `<section class="card scPanel scModelP"><div class="scMedia">${scSlider(scImgs(m),graphCar(scCar1(m)))}</div><div class="scInfo"><div class="scHead">${scLogo(b)}<div class="fill"><small class="scLvl">${scLvl(1)} · ${esc(labelOf(b))}</small><h2>${esc(labelOf(m))}</h2></div>${scEditBtn(m)}</div>
+ ${ab?`<p class="scAbout">${esc(ab)}</p>`:scNoData(m,en?'No model overview yet':'لسه مفيش نبذة عن الموديل')}
+ <div class="scStats"><div><small>${en?'Price range':'متوسط الأسعار'}</small><b>${scRangeTxt(m)}</b></div><div><small>${en?'Trims':'الفئات'}</small><b>${ts.length}</b></div><div><small>${en?'Available in stock':'متاح في المخزون'}</small><b>${scStock(m)}</b></div></div></div></section>
+ <section class="card scPanel"><h3>${en?'General specs (all trims)':'المواصفات العامة (مشتركة بين كل الفئات)'}</h3>${sp.length?scSpecTable(sp):scNoData(m,en?'No general specs yet':'لسه مفيش مواصفات عامة')}</section>
+ <h3 class="scH3">${en?'Trims':'الفئات'}</h3><div class="scTrims">${ts.map(n=>{const ys=scKids(n).sort((a,c)=>+c.name- +a.name);return `<button class="card scTrimC" onclick="scGo(${n.id})"><div class="split"><b>${esc(labelOf(n))}</b><span class="scPrice">${scRangeTxt(n)}</span></div><div class="scYears">${ys.map(y=>{const c=get('cars',y.ref);return `<span>${esc(y.name)}${c?' · '+num(c.price):''}</span>`}).join('')}</div><small class="sub">${scSpecs(n).length?scSpecs(n).length+(en?' specs':' مواصفة'):''}${scImgs(n).length?' · '+scImgs(n).length+(en?' photos':' صورة'):''} ${scStock(n)?'· '+scStock(n)+(en?' in stock':' متاح'):''}</small></button>`}).join('')||`<p class="sub">${en?'No trims':'مفيش فئات'}</p>`}</div>`}
+function scTrim(t,m){const ys=scKids(t).sort((a,c)=>+c.name- +a.name),sp=scSpecs(t),im=scImgs(t),ms=scSpecs(m);
+ const rows=ys.map(y=>{const c=get('cars',y.ref),n=c?units().filter(u=>u.car===c.id&&+u.state===0).length:0;return c?`<tr><td><b>${esc(y.name)}</b></td><td><b class="scPrice">${money(c.price)}</b></td><td class="sub">${money(c.official)}</td><td>${n?`<span class="pill okPill">${n} ${en?'available':'متاحة'}</span>`:`<span class="sub">${en?'On order':'بالطلب'}</span>`}</td></tr>`:''}).join('');
+ return `<section class="card scPanel"><div class="scHead"><div class="fill"><small class="scLvl">${scLvl(2)} · ${esc(labelOf(m))}</small><h2>${esc(labelOf(m))} ${esc(labelOf(t))}</h2></div>${scEditBtn(t)}</div>
+ <div class="tableWrap"><table class="scPriceT"><thead><tr><th>${en?'Model year':'سنة الصنع'}</th><th>${en?'Selling price':'سعر البيع'}</th><th>${en?'Official price':'السعر الرسمي'}</th><th>${en?'Stock':'المخزون'}</th></tr></thead><tbody>${rows||`<tr><td colspan="4" class="sub">${en?'No prices yet':'لسه مفيش أسعار'}</td></tr>`}</tbody></table></div></section>
+ <section class="card scPanel"><h3>${en?'Trim specs':'مواصفات الفئة'}</h3>${sp.length?scSpecTable(sp):scNoData(t,en?'No trim specs yet':'لسه مفيش مواصفات للفئة')}${ms.length?`<details class="scMore"><summary>${en?'General model specs':'المواصفات العامة للموديل'} (${ms.length})</summary>${scSpecTable(ms)}</details>`:''}</section>
+ ${im.length?`<section class="card scPanel"><h3>${en?'What makes this trim special':'صور مميزة للفئة'}</h3>${scSlider(im,'')}</section>`:''}`}
+function scSlider(imgs,fallback){if(!imgs.length)return `<div class="scSlider empty">${fallback}</div>`;
+ return `<div class="scSlider"><div class="scTrack" onscroll="scDots(this)">${imgs.map((s,i)=>`<img src="${s}" alt="${en?'Photo ':'صورة '}${i+1}" loading="lazy" onclick="scZoom(this.src)">`).join('')}</div>${imgs.length>1?`<button type="button" class="scNav prev" onclick="scSlide(this,-1)" aria-label="${en?'Previous photo':'الصورة اللي قبل'}">${ic(en?'ChevronLeft':'ChevronRight')}</button><button type="button" class="scNav next" onclick="scSlide(this,1)" aria-label="${en?'Next photo':'الصورة اللي بعد'}">${ic(en?'ChevronRight':'ChevronLeft')}</button><div class="scDots">${imgs.map((_,i)=>`<span class="${i?'':'on'}"></span>`).join('')}</div>`:''}</div>`}
+function scSlide(b,dir){const t=b.parentNode.querySelector('.scTrack'),rtl=getComputedStyle(t).direction==='rtl',w=t.clientWidth,n=t.children.length,i=Math.round(Math.abs(t.scrollLeft)/w),j=(i+dir+n)%n;t.scrollTo({left:j*w*(rtl?-1:1),behavior:'smooth'})}
+function scDots(t){const i=Math.round(Math.abs(t.scrollLeft)/t.clientWidth);t.parentNode.querySelectorAll('.scDots span').forEach((d,k)=>d.classList.toggle('on',k===i))}
+function scZoom(src){modal(en?'Photo':'صورة',`<div class="body"><img class="scZoom" src="${src}" alt=""></div>`)}
+/* catalog data fields (optional tab) */
+function scFields(n,d){const s=n?.sc||{};SCI=scImgs(n).slice();SCMAX=d===1?6:d===2?4:0;
+ const ta=(k,t,v,ph)=>field(k,t,`<textarea name="${k}" id="${k}" maxlength="3000" rows="5" placeholder="${esc(ph||'')}">${esc(v||'')}</textarea>`,true);
+ return (d<2?ta('scAbout',d?(en?'Model overview (Arabic)':'نبذة عن الموديل'):(en?'Brand overview (Arabic)':'نبذة عن الماركة'),s.about)+ta('scAboutEn',en?'Overview in English (optional)':'النبذة بالإنجليزي (اختياري)',s.aboutEn):'')+
+ (d?ta('scSpecs',d===1?(en?'General specs shared by all trims':'المواصفات العامة المشتركة بين كل الفئات'):(en?'Trim specs':'مواصفات الفئة'),s.specs,en?'One spec per line, e.g.\nEngine: 1.6 L\nTransmission: Automatic':'مواصفة في كل سطر، مثلًا:\nالمحرك: 1.6 لتر\nناقل الحركة: أوتوماتيك')+
+  field('scImgsF',d===1?(en?'Model photos (up to 6)':'صور الموديل (لحد 6 صور)'):(en?'Special photos, e.g. rims or accessories (optional, up to 4)':'صور مميزة للفئة زي الجنط أو كمالية (اختياري، لحد 4)'),`<div id="scImgs" class="scThumbs">${scThumbs()}</div><div class="row wrap">${btn(en?'Upload photos':'رفع صور','scPick(0)','Upload','sm')}${btn(en?'Take a photo':'تصوير','scPick(1)','Camera','sm')}</div>`,true):'')+
+ info(d===0?(en?'The price range is calculated automatically from the selling prices of this brand.':'متوسط الأسعار بيتحسب لوحده من أسعار البيع بتاعة الماركة.'):d===1?(en?'The price range is calculated automatically from the selling prices of its trims.':'متوسط الأسعار بيتحسب لوحده من أسعار البيع بتاعة الفئات.'):(en?'The trim price comes from the selling price of each model year.':'سعر الفئة بييجي من سعر البيع بتاع كل سنة صنع.'))}
+function scThumbs(){return SCI.map((s,i)=>`<span class="scThumb"><img src="${s}" alt=""><button type="button" onclick="SCI.splice(${i},1);$('scImgs').innerHTML=scThumbs()" aria-label="${en?'Remove photo':'شيل الصورة'}">×</button></span>`).join('')||`<small class="sub">${en?'No photos yet':'مفيش صور لسه'}</small>`}
+function scPick(cam){if(SCI.length>=SCMAX)return toast(en?`Up to ${SCMAX} photos`:`لحد ${SCMAX} صور بس`);const i=document.createElement('input');i.type='file';i.accept='image/*';if(cam)i.setAttribute('capture','environment');else i.multiple=true;i.hidden=true;document.body.appendChild(i);
+ i.onchange=async()=>{for(const f of [...i.files]){if(SCI.length>=SCMAX){toast(en?`Up to ${SCMAX} photos`:`لحد ${SCMAX} صور بس`);break}try{SCI.push(await shrinkImg(f,1000,.72))}catch{toast(en?'Could not read the image':'مقدرتش أقرا الصورة')}}i.remove();const e=$('scImgs');if(e)e.innerHTML=scThumbs()};i.click()}
+function scRead(o,d,n){const sc={};if(d<2){if(o.scAbout)sc.about=o.scAbout;if(o.scAboutEn)sc.aboutEn=o.scAboutEn}if(d&&o.scSpecs)sc.specs=o.scSpecs;if(d&&SCI.length)sc.imgs=SCI.slice(0,SCMAX);
+ const grow=JSON.stringify(sc).length-JSON.stringify(n?.sc||{}).length;if(grow>0&&JSON.stringify(db).length+grow>4.6e6)throw Error(en?'Storage is almost full. Use fewer photos.':'مساحة التخزين قربت تخلص. قلّل عدد الصور.');
+ return Object.keys(sc).length?sc:null}
+function scTabs(){return `<div class="full scTabs" role="tablist"><button type="button" role="tab" class="on" aria-selected="true" onclick="scTab(0)">${en?'Basic data':'البيانات الأساسية'}</button><button type="button" role="tab" aria-selected="false" onclick="scTab(1)">${en?'Sales catalog data':'بيانات كتالوج المبيعات'} <small>${en?'optional':'اختياري'}</small></button></div>`}
+function scTab(i){document.querySelectorAll('#form .scPane').forEach(p=>p.classList.toggle('off',+p.dataset.pane!==i));document.querySelectorAll('#form .scTabs button').forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-selected',k===i)})}
+function scEdit(id){if(!editable('cars'))return;const n=nodeAt('cars',id);if(!n||n.d>2)return;
+ form((en?'Sales catalog data · ':'بيانات كتالوج المبيعات · ')+nodePath('cars',n).map(labelOf).join(' / '),scFields(n,n.d),o=>{const sc=scRead(o,n.d,n);if(sc)n.sc=sc;else delete n.sc;done(en?'Catalog data saved':'اتحفظت بيانات الكتالوج')},en?'Save':'حفظ')}
+function scDemo(){if(db.demoSc||!db.hierarchy)return;db.demoSc=1;const N=(d,name)=>db.hierarchy.cars.find(x=>x.d===d&&x.name===name);
+ const set=(n,sc)=>{if(n&&!n.sc)n.sc=sc};
+ set(N(0,'Hyundai'),{about:'ماركة كورية من أكتر الماركات انتشارًا في مصر، معروفة بقطع غيار متوفرة وصيانة اقتصادية وضمان طويل.',aboutEn:'A Korean brand widely sold in Egypt, known for available spare parts, affordable servicing and a long warranty.'});
+ set(N(0,'Toyota'),{about:'ماركة يابانية معروفة بالاعتمادية وقيمة إعادة بيع عالية.',aboutEn:'A Japanese brand known for reliability and strong resale value.'});
+ set(N(1,'Elantra CN7'),{about:'سيدان عائلية بتصميم عصري ومساحة داخلية واسعة.',aboutEn:'A family sedan with a modern design and a roomy cabin.',specs:'المحرك: 1.6 لتر بنزين\nناقل الحركة: أوتوماتيك\nعدد الأبواب: 4\nعدد الركاب: 5'});
+ set(N(1,'Corolla'),{about:'سيدان مدمجة اقتصادية في استهلاك البنزين.',aboutEn:'A compact, fuel-efficient sedan.',specs:'المحرك: 1.6 لتر بنزين\nناقل الحركة: أوتوماتيك\nعدد الركاب: 5'});
+ const mo=db.hierarchy.cars.find(x=>x.d===2&&x.name==='Modern'&&nodeAt('cars',x.p)?.name==='Elantra CN7');set(mo,{specs:'الجنوط: سبور 16 بوصة\nالشاشة: 8 بوصة\nكاميرا خلفية: موجودة\nفتحة سقف: لا'})}
 function carAliases(c){return c?[c.brandAr,c.brandEn,c.modelAr,c.modelEn,c.trimAr,c.trimEn].join(' '):''}
-migrateV12();save();units();bootstrapCatalog();setupBilingual();view='board';render();
+migrateV12();save();units();bootstrapCatalog();scDemo();save();setupBilingual();view='board';render();
 </script><script id="appLayerJs">
 /* ===== LEADGEAR v22 · Mobile app layer =====
    Wraps the existing app (go / render / modal / closeD / layout) without changing its logic.
